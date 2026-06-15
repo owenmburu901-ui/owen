@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dream Web Solutions - High Speed Fiber Wi-Fi Mombasa</title>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --kenya-red: #E31837;
+            --kenya-green: #008751;
+            --neon-blue: #00F0FF;     
+            --cyber-dark: #070B19;     
+            --card-dark: #111827;      
+            --coastal-gold: #F2A900;
+            --pk-orange: #f59e3d;     /* Exact orange from pk.png */
+            --pk-text-dark: #2d2d2d;  /* Dark grey font for pk.png cards */
+            --text-main: #F3F4F6;
+            --text-muted: #9CA3AF;
+            --pure-white: #FFFFFF;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        h1, h2, h3, .logo-text h1 {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+
+        body {
+            background-color: var(--cyber-dark);
+            color: var(--text-main);
+            background-image: radial-gradient(rgba(0, 240, 255, 0.05) 1px, transparent 0);
+            background-size: 24px 24px;
+        }
+
+        /* --- TRICOLOR KENYAN TOP RIBBON --- */
+        .kenya-ribbon {
+            height: 4px;
+            display: flex;
+            width: 100%;
+        }
+        .ribbon-black { flex: 1; background: #000; }
+        .ribbon-red { flex: 1; background: var(--kenya-red); }
+        .ribbon-green { flex: 1; background: var(--kenya-green); }
+
+        /* --- TOP BAR --- */
+        .top-info-bar {
+            background-color: #020617;
+            color: var(--pure-white);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 6%;
+            font-size: 13px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .contact-links, .social-right {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+        .contact-links a {
+            color: var(--pure-white);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .mpesa-badge {
+            background: #47A851;
+            color: white;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-weight: bold;
+            font-size: 11px;
+            letter-spacing: 0.5px;
+            box-shadow: 0 0 10px rgba(71, 168, 81, 0.3);
+        }
+
+        /* --- MAIN HEADER --- */
+        header {
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(12px);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 6%;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .logo-box {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .tusks-icon {
+            font-size: 32px;
+            color: var(--neon-blue);
+            text-shadow: 0 0 15px rgba(0, 240, 255, 0.4);
+            display: flex;
+            gap: 2px;
+        }
+        .logo-text h1 {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--pure-white);
+            line-height: 1;
+            letter-spacing: 0.5px;
+        }
+        .logo-text p {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--coastal-gold);
+            font-weight: 700;
+        }
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+        nav ul li a {
+            text-decoration: none;
+            color: var(--text-muted);
+            font-weight: 600;
+            font-size: 14px;
+            transition: all 0.2s;
+        }
+        nav ul li a:hover, nav ul li a.active {
+            color: var(--neon-blue);
+            text-shadow: 0 0 8px rgba(0, 240, 255, 0.5);
+        }
+
+        /* --- HERO BANNER --- */
+        .hero-banner {
+            position: relative;
+            background: linear-gradient(rgba(7, 11, 25, 0.85), rgba(7, 11, 25, 0.4)), url('https://images.unsplash.com/photo-1590523277543-a94d2e4eb00b?auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;
+            height: 520px;
+            display: flex;
+            align-items: center;
+            padding: 0 6%;
+        }
+        .hero-txt-wrapper {
+            max-width: 650px;
+        }
+        .hero-txt-wrapper .karibu {
+            color: var(--neon-blue);
+            font-size: 18px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 10px;
+        }
+        .hero-txt-wrapper h2 {
+            font-size: 48px;
+            font-weight: 700;
+            line-height: 1.1;
+            margin-bottom: 20px;
+            color: var(--pure-white);
+        }
+        .hero-txt-wrapper p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            color: var(--text-muted);
+        }
+        .cta-group {
+            display: flex;
+            gap: 15px;
+        }
+        .action-btn {
+            padding: 14px 28px;
+            font-weight: 700;
+            text-decoration: none;
+            border-radius: 6px;
+            font-size: 14px;
+            text-transform: uppercase;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: all 0.2s;
+        }
+        .action-btn:hover {
+            transform: translateY(-2px);
+        }
+        .btn-gold { 
+            background: var(--coastal-gold); 
+            color: #000; 
+            box-shadow: 0 4px 15px rgba(242, 169, 0, 0.3);
+        }
+        .btn-trans { 
+            border: 2px solid var(--neon-blue); 
+            color: var(--neon-blue);
+            box-shadow: 0 0 15px rgba(0, 240, 255, 0.1);
+        }
+        .btn-trans:hover {
+            background: rgba(0, 240, 255, 0.1);
+        }
+
+        /* Floating WhatsApp Hook */
+        .wa-float-card {
+            position: absolute;
+            right: 6%;
+            bottom: -30px;
+            background: var(--card-dark);
+            padding: 15px 25px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            z-index: 10;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-left: 5px solid #25D366;
+        }
+        .wa-float-card i { font-size: 36px; color: #25D366; }
+        .wa-card-info span { display: block; font-size: 12px; color: var(--text-muted); }
+        .wa-card-info strong { font-size: 18px; color: var(--pure-white); }
+
+        /* --- VALUE METRICS BAR --- */
+        .metrics-grid {
+            background: #090F22;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            padding: 70px 6% 50px 6%;
+            gap: 30px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .metric-block {
+            display: flex;
+            gap: 15px;
+        }
+        .metric-block .icon-wrap {
+            background: rgba(0, 240, 255, 0.1);
+            color: var(--neon-blue);
+            width: 55px;
+            height: 55px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            flex-shrink: 0;
+            border: 1px solid rgba(0, 240, 255, 0.2);
+        }
+        .metric-block h3 { font-size: 16px; color: var(--pure-white); margin-bottom: 6px; }
+        .metric-block p { font-size: 13px; color: var(--text-muted); line-height: 1.5; }
+
+        /* --- DATA PACKAGES & COVERAGE GRID --- */
+        .dual-layout {
+            display: grid;
+            grid-template-columns: 1.3fr 0.7fr;
+            padding: 60px 6%;
+            gap: 40px;
+        }
+        .block-header {
+            color: var(--pure-white);
+            font-size: 24px;
+            margin-bottom: 30px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .block-header::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        /* --- MATCHING pk.png PRICING LAYOUT --- */
+        .pricing-deck {
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            gap: 24px;
+        }
+        .tier-card {
+            background: var(--pure-white);
+            border: 1px solid #e2e8f0;
+            border-radius: 16px;
+            padding: 30px 24px 24px 24px;
+            text-align: left;
+            display: flex;
+            flex-direction: column;
+            grid-column: span 2; /* 3 cards fit nicely across */
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+        }
+        /* Offset alignment matching the bottom row of pk.png */
+        .tier-card.row-2 {
+            grid-column: span 3; /* Split remaining space evenly across 2 cards */
+        }
+        .tier-tag {
+            font-size: 11px;
+            text-transform: uppercase;
+            font-weight: 700;
+            color: var(--pk-orange);
+            letter-spacing: 0.5px;
+            margin-bottom: 4px;
+        }
+        .tier-speed-title {
+            font-size: 32px;
+            font-weight: 700;
+            color: var(--pk-text-dark);
+            line-height: 1.2;
+            margin-bottom: 6px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .tier-cost-label {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--pk-orange);
+            margin-bottom: 24px;
+        }
+        .tier-features-list {
+            list-style: none;
+            margin-bottom: 24px;
+            flex-grow: 1;
+        }
+        .tier-features-list li {
+            font-size: 13px;
+            color: #555555;
+            margin-bottom: 8px;
+            position: relative;
+            padding-left: 14px;
+            line-height: 1.4;
+        }
+        /* Minimal circular bullet layout mimicking pk.png */
+        .tier-features-list li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: #333333;
+            font-size: 14px;
+        }
+        .pk-signup-btn {
+            background-color: var(--pk-orange);
+            color: var(--pure-white);
+            text-align: center;
+            padding: 12px;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 14px;
+            text-decoration: none;
+            display: block;
+            width: 100%;
+            transition: opacity 0.2s;
+        }
+        .pk-signup-btn:hover {
+            opacity: 0.9;
+        }
+
+        /* Coverage Blocks */
+        .hood-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+        .hood-node {
+            position: relative;
+            border-radius: 8px;
+            overflow: hidden;
+            height: 120px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .hood-node img { width: 100%; height: 100%; object-fit: cover; filter: brightness(0.7) contrast(1.1); transition: transform 0.3s; }
+        .hood-node:hover img { transform: scale(1.05); }
+        .hood-label {
+            position: absolute;
+            bottom: 12px;
+            left: 12px;
+            background: rgba(2, 6, 23, 0.85);
+            backdrop-filter: blur(4px);
+            color: white;
+            padding: 4px 12px;
+            font-size: 12px;
+            font-weight: bold;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        /* --- KENYAN VALUE TRUST BAR --- */
+        .patriot-bar {
+            background: #040814;
+            color: var(--pure-white);
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            padding: 40px 6%;
+            gap: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .patriot-node { display: flex; align-items: center; gap: 15px; }
+        .patriot-node i { font-size: 28px; color: var(--neon-blue); }
+        .patriot-node .flag-mini { width: 35px; height: 24px; object-fit: cover; border-radius: 2px; }
+        .patriot-info h4 { font-size: 14px; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 2px; }
+        .patriot-info p { font-size: 12px; color: var(--text-muted); }
+
+        /* --- BOTTOM CALL TO ACTION --- */
+        .bottom-cta {
+            background: linear-gradient(135deg, #7F0000, var(--kenya-red));
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 35px 6%;
+            box-shadow: inset 0 0 30px rgba(0,0,0,0.2);
+        }
+        .cta-left h3 { font-size: 24px; margin-bottom: 4px; }
+        .cta-left p { color: #FECACA; font-size: 14px; }
+        .phone-pill {
+            background: var(--pure-white);
+            color: #000;
+            padding: 14px 28px;
+            font-weight: bold;
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 18px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background: #02040A;
+            color: var(--text-muted);
+            padding: 25px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 13px;
+        }
+        footer a { color: var(--text-muted); text-decoration: none; margin-left: 15px; }
+        footer a:hover { color: var(--neon-blue); }
+
+        /* Responsive Breakpoints */
+        @media (max-width: 1200px) {
+            .pricing-deck { grid-template-columns: repeat(4, 1fr); }
+            .tier-card { grid-column: span 2; }
+            .tier-card.row-2 { grid-column: span 2; }
+        }
+        @media (max-width: 992px) {
+            .dual-layout, .metrics-grid, .patriot-bar { grid-template-columns: repeat(2, 1fr); }
+            .pricing-deck { grid-template-columns: 1fr; }
+            .tier-card, .tier-card.row-2 { grid-column: span 1; }
+            .bottom-cta { flex-direction: column; gap: 20px; text-align: center; }
+        }
+        @media (max-width: 600px) {
+            .top-info-bar, header, .dual-layout, .metrics-grid, .patriot-bar, .hood-grid { grid-template-columns: 1fr; flex-direction: column; text-align: center; }
+            .contact-links, .social-right { flex-direction: column; gap: 10px; }
+            .metric-block, .patriot-node { flex-direction: column; text-align: center; align-items: center; }
+            .hero-txt-wrapper h2 { font-size: 32px; }
+            .cta-group { flex-direction: column; }
+            .wa-float-card { position: relative; margin: 20px auto 0 auto; right: auto; bottom: auto; justify-content: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- KENYAN FLAG TRICOLOR TOP ACCENT -->
+    <div class="kenya-ribbon">
+        <div class="ribbon-black"></div>
+        <div class="ribbon-red"></div>
+        <div class="ribbon-green"></div>
+    </div>
+
+    <!-- TOP INFORMATION HEADER -->
+    <div class="top-info-bar">
+        <div class="contact-links">
+            <span><i class="fa-solid fa-location-dot" style="color:var(--kenya-red)"></i> Moi Avenue, Mombasa</span>
+            <a href="tel:0704028401"><i class="fa-solid fa-phone"></i> 0704 028 401</a>
+            <span class="mpesa-badge">Lipa na M-PESA Available</span>
+        </div>
+        <div class="social-right">
+            <a href="mailto:owen.mburu@yahoo.com" style="color:white; text-decoration:none;"><i class="fa-solid fa-envelope"></i> owen.mburu@yahoo.com</a>
+            <div class="contact-links" style="gap:12px; margin-left:10px;">
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN INTERACTIVE MENU -->
+    <header>
+        <div class="logo-box">
+            <div class="tusks-icon">
+                <i class="fa-solid fa-wifi"></i>
+            </div>
+            <div class="logo-text">
+                <h1>DREAM WEB</h1>
+                <p>Solutions</p>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#" class="active">Nyumbani</a></li>
+                <li><a href="#packages">Internet Packages</a></li>
+                <li><a href="#coverage">Coverage Areas</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- INTRO HERO SECTION -->
+    <section class="hero-banner">
+        <div class="hero-txt-wrapper">
+            <div class="karibu">Karibu Sana</div>
+            <h2>Fibre Internet ya Kasi Zaidi Mombasa</h2>
+            <p>Experience uninterrupted streaming, lightning-fast downloads, and reliable home office setups tailored beautifully for coastal families and businesses.</p>
+            <div class="cta-group">
+                <a href="#contact" class="action-btn btn-gold">Pata Mtandao Sasa <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="#packages" class="action-btn btn-trans">Angalia Packages</a>
+            </div>
+        </div>
+
+        <!-- Floating Quick WhatsApp Target -->
+        <div class="wa-float-card">
+            <i class="fa-brands fa-whatsapp"></i>
+            <div class="wa-card-info">
+                <span>Tuma ujumbe WhatsApp</span>
+                <strong>0704 028 401</strong>
+            </div>
+        </div>
+    </section>
+
+    <!-- SELLING METRICS -->
+    <section class="metrics-grid">
+        <div class="metric-block">
+            <div class="icon-wrap"><i class="fa-solid fa-bolt"></i></div>
+            <div>
+                <h3>No Throttling</h3>
+                <p>Enjoy raw, true unlimited speeds all month long without arbitrary drops.</p>
+            </div>
+        </div>
+        <div class="metric-block">
+            <div class="icon-wrap"><i class="fa-solid fa-tv"></i></div>
+            <div>
+                <h3>Perfect for Streaming</h3>
+                <p>Stream 4K Netflix, YouTube, and live football matches seamlessly without buffer.</p>
+            </div>
+        </div>
+        <div class="metric-block">
+            <div class="icon-wrap"><i class="fa-solid fa-briefcase"></i></div>
+            <div>
+                <h3>Biashara Friendly</h3>
+                <p>Dedicated pipelines engineered flawlessly to keep enterprise workflows running 24/7.</p>
+            </div>
+        </div>
+        <div class="metric-block">
+            <div class="icon-wrap"><i class="fa-solid fa-clock"></i></div>
+            <div>
+                <h3>24/7 Local Support</h3>
+                <p>Our dedicated engineering response team is situated right here in Mombasa to serve you.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAIN DATA DISPLAY COMPONENT -->
+    <div class="dual-layout">
+        
+        <!-- Left Pane: Our Fixed Internet Tiers (Reconfigured precisely to mirror pk.png) -->
+        <section id="packages">
+            <h2 class="block-header">Internet Packages</h2>
+            <div class="pricing-deck">
+                
+                <!-- Card 1 -->
+                <div class="tier-card">
+                    <div class="tier-tag">Fast</div>
+                    <div class="tier-speed-title">Fibre 20mbps</div>
+                    <div class="tier-cost-label">KES 2,799</div>
+                    <ul class="tier-features-list">
+                        <li>Up to 20 mbps download</li>
+                        <li>Up to 20 mbps upload</li>
+                        <li>Unlimited usage</li>
+                        <li>Free Wi-Fi router which provides Wi-Fi in your home</li>
+                    </ul>
+                    <a href="#contact" class="pk-signup-btn">Sign up</a>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="tier-card">
+                    <div class="tier-tag">Fast</div>
+                    <div class="tier-speed-title">Fibre 40mbps</div>
+                    <div class="tier-cost-label">KES 3,799</div>
+                    <ul class="tier-features-list">
+                        <li>Up to 40 mbps download</li>
+                        <li>Up to 40 mbps upload</li>
+                        <li>Unlimited usage</li>
+                        <li>Free Wi-Fi router which provides Wi-Fi in your home</li>
+                    </ul>
+                    <a href="#contact" class="pk-signup-btn">Sign up</a>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="tier-card">
+                    <div class="tier-tag">Super Fast</div>
+                    <div class="tier-speed-title">Fibre 60mbps</div>
+                    <div class="tier-cost-label">KES 4,499</div>
+                    <ul class="tier-features-list">
+                        <li>Up to 60 mbps download</li>
+                        <li>Up to 60 mbps upload</li>
+                        <li>Unlimited usage</li>
+                        <li>Free Wi-Fi router which provides Wi-Fi in your home</li>
+                    </ul>
+                    <a href="#contact" class="pk-signup-btn">Sign up</a>
+                </div>
+
+                <!-- Card 4 (Row 2 Layout) -->
+                <div class="tier-card row-2">
+                    <div class="tier-tag">Lightning Fast</div>
+                    <div class="tier-speed-title">Fibre 80mbps</div>
+                    <div class="tier-cost-label">KES 6,999</div>
+                    <ul class="tier-features-list">
+                        <li>Up to 80 mbps download</li>
+                        <li>Up to 80 mbps upload</li>
+                        <li>Unlimited usage</li>
+                        <li>Free Wi-Fi router which provides Wi-Fi in your home</li>
+                    </ul>
+                    <a href="#contact" class="pk-signup-btn">Sign up</a>
+                </div>
+
+                <!-- Card 5 (Row 2 Layout) -->
+                <div class="tier-card row-2">
+                    <div class="tier-tag">Turbo Charged</div>
+                    <div class="tier-speed-title">Fibre 100mbps</div>
+                    <div class="tier-cost-label">KES 11,999</div>
+                    <ul class="tier-features-list">
+                        <li>Up to 100 mbps download</li>
+                        <li>Up to 100 mbps upload</li>
+                        <li>Unlimited usage</li>
+                        <li>Free Wi-Fi router which provides Wi-Fi in your home</li>
+                    </ul>
+                    <a href="#contact" class="pk-signup-btn">Sign up</a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Right Pane: Local Coverage Nodes -->
+        <section id="coverage">
+            <h2 class="block-header">We Cover</h2>
+            <div class="hood-grid">
+                <div class="hood-node">
+                    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=300&q=80" alt="Nyali">
+                    <div class="hood-label"><i class="fa-solid fa-location-dot" style="color:var(--neon-blue)"></i> Nyali</div>
+                </div>
+                <div class="hood-node">
+                    <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=300&q=80" alt="Bamburi">
+                    <div class="hood-label"><i class="fa-solid fa-location-dot" style="color:var(--neon-blue)"></i> Bamburi</div>
+                </div>
+                <div class="hood-node">
+                    <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=300&q=80" alt="Kisauni">
+                    <div class="hood-label"><i class="fa-solid fa-location-dot" style="color:var(--neon-blue)"></i> Kisauni</div>
+                </div>
+                <div class="hood-node">
+                    <img src="https://images.unsplash.com/photo-1506929562872-bb421503ef21?auto=format&fit=crop&w=300&q=80" alt="Mtwapa">
+                    <div class="hood-label"><i class="fa-solid fa-location-dot" style="color:var(--neon-blue)"></i> Mtwapa</div>
+                </div>
+                <div class="hood-node">
+                    <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=300&q=80" alt="Likoni">
+                    <div class="hood-label"><i class="fa-solid fa-location-dot" style="color:var(--neon-blue)"></i> Likoni</div>
+                </div>
+                <div class="hood-node">
+                    <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=300&q=80" alt="Mombasa CBD">
+                    <div class="hood-label"><i class="fa-solid fa-location-dot" style="color:var(--neon-blue)"></i> Mombasa CBD</div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- LOCAL PATENT TRUST ELEMENTS -->
+    <section class="patriot-bar">
+        <div class="patriot-node">
+            <svg class="flag-mini" viewBox="0 0 60 40">
+                <rect width="60" height="40" fill="#000"/>
+                <rect y="12" width="60" height="16" fill="#fff"/>
+                <rect y="15" width="60" height="10" fill="#990000"/>
+                <rect y="28" width="60" height="12" fill="#006600"/>
+            </svg>
+            <div class="patriot-info">
+                <h4>100% Kenyan Owned</h4>
+                <p>Proudly serving Mombasa County</p>
+            </div>
+        </div>
+        <div class="patriot-node">
+            <i class="fa-solid fa-tower-cell"></i>
+            <div class="patriot-info">
+                <h4>Local Infrastructure</h4>
+                <p>Fiber optic networks optimized for the coast</p>
+            </div>
+        </div>
+        <div class="patriot-node">
+            <i class="fa-solid fa-handshake"></i>
+            <div class="patriot-info">
+                <h4>No Hidden Charges</h4>
+                <p>What you pay is exactly what you get</p>
+            </div>
+        </div>
+        <div class="patriot-node">
+            <i class="fa-solid fa-face-smile"></i>
+            <div class="patriot-info">
+                <h4>Furaha ya Wateja</h4>
+                <p>Highly rated by over 5,000 coastal homes</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CALL TO ACTION OUTRO FOOTER -->
+    <section id="contact" class="bottom-cta">
+        <div class="cta-left">
+            <h3>Uko tayari kuunganishwa?</h3>
+            <p>Get set up within 24 hours. Reach out to our line below.</p>
+        </div>
+        <div class="phone-pill">
+            <i class="fa-solid fa-phone" style="color:var(--kenya-red)"></i> 0704 028 401
+        </div>
+    </section>
+
+    <!-- CREDITS -->
+    <footer>
+        <div>© 2026 Dream Web Solutions. Haki zote zimehifadhiwa.</div>
+        <div>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms & Conditions</a>
+        </div>
+    </footer>
+
+</body>
+</html>
